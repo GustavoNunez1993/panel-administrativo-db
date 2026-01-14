@@ -1,0 +1,7 @@
+.p-menubar {
+  border: none !important;
+}
+
+.p-menubar .p-menuitem-link {
+  color: white !important;
+}
